@@ -1,0 +1,21 @@
+Why is a tree appropriate for the doctor structure?
+When might a software engineer use preorder, inorder, or postorder traversals?
+How do heaps help simulate real-time systems like emergency intake?
+
+
+The Tree class implements a binary tree structure that mirrors hierarchical relationships. 
+This design choice effectively captures natural reporting structures - from top-level management 
+down to team members. The tree supports three traversal methods: preorder for top-down organizational 
+charts, inorder for sorted department listings, and postorder for bottom-up resource management. 
+This hierarchical model ensures clear reporting chains and efficient organizational oversight.
+Complementing this, the MinHeap class manages patient triage through a priority queue system.
+By maintaining the patient with the highest urgency (lowest numerical value) at the root, the heap ensures 
+that urgent cases receive immediate attention regardless of arrival order. The heap's O(log n) insertion 
+and extraction operations provide real-time responsiveness essential for emergency intake scenarios.
+The system's strength lies in the symbiotic relationship between these structures: the tree manages stable 
+organizational relationships while the heap handles dynamic priority-based patient flow. This separation of 
+concerns allows each component to excel in its domain - the tree in representing persistent hierarchical data, 
+and the heap in managing time-sensitive prioritization.
+This design provides scalability for growing hospital networks while maintaining performance critical for 
+life-saving interventions. The implementation successfully balances organizational structure with emergency 
+responsiveness, creating a robust foundation for healthcare management software.
